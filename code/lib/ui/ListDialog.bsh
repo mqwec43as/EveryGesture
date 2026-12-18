@@ -458,6 +458,15 @@ This ListDialog(This config) {
 			textView.setVisibility(View.GONE);
 		}
 	}
+	
+	/*
+	 * Set preselect items
+	 */
+	void setPreSelectedItems(List list) {
+		if (isMulti) {
+			preSelect = list;
+		}
+	}
 
 	/*
 	 * Show filter input
